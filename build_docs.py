@@ -16,7 +16,19 @@ def convert_figure(block):
     alt = re.search(r'\*\*대체 텍스트:\*\*\s*(.*)$', block, re.M)
     out = ['<figure class="fig" markdown="1">', '']
     if imgs:
-        out += imgs
+        for im in imgs:
+            src = re.search(r'\(([^)]*)\)', im).group(1)
+            path = os.path.join(SRC, src)
+            if src.endswith('.svg') and os.path.exists(path):
+                # SVG는 페이지 안에 직접 넣어 사이트 글꼴과 밝은/어두운 화면 색을 따르게 한다
+                svg = open(path, encoding='utf-8').read()
+                svg = re.sub(r'<svg ([^>]*?)width="\d+" height="\d+"', r'<svg \1', svg, count=1)
+                # 페이지에 넣을 때는 그림에 필요 없는 메타데이터 블록을 뺀다(파일 자체는 그대로 둔다)
+                svg = re.sub(r'<metadata>.*?</metadata>', '', svg, flags=re.S)
+                svg = re.sub(r'\s+xmlns:c2pa="[^"]*"', '', svg)
+                out.append('<div class="fig-svg">' + ' '.join(svg.split('\n')) + '</div>')
+            else:
+                out.append(im if not alt else im.replace('![]', f'![{alt.group(1).strip()}]', 1))
     elif code:
         out.append(code.group(0))
     out += ['', f'<figcaption>그림 {num} {title}</figcaption>', '', '</figure>']
