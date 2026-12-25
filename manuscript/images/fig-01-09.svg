@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 720" width="560" height="720" role="img" aria-labelledby="g0109-t g0109-d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="g0109-t">그림 1-9 하나의 요청에서 앱·모델·도구·Skill이 주고받는 정보</title>
+<desc id="g0109-d">사용자의 요청을 앱이 받아 Skill과 함께 모델에 전달하고, 모델이 문서 검색과 파일 읽기를 차례로 요청하면 앱이 도구를 실행해 결과를 돌려주며, 세 번째 모델 실행에서 최종 정리를 만들어 앱이 화면에 표시하는 순서도. 위에서 아래로 시간이 흐른다.</desc>
+<style>.t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;fill:var(--g-ink,#24271f);font-size:15px}
+.sf{font-family:'Noto Serif KR','Nanum Myeongjo','AppleMyungjo',serif}
+.s{font-size:12.5px;fill:var(--g-muted,#74786d)}
+.xs{font-size:11.5px;fill:var(--g-muted,#74786d)}
+.h{font-size:19px;font-weight:600}
+.b{font-weight:700}
+.on{fill:var(--g-on,#ffffff)}
+.on-d{fill:var(--g-on-d,#2b2410)}
+.ln{stroke:var(--g-line,#a3a69b);stroke-width:1.4;fill:none}
+.dl{stroke:var(--g-line,#a3a69b);stroke-width:1.4;fill:none;stroke-dasharray:3 4;stroke-linecap:round}
+.band{fill:var(--g-band,#f3f1ea)}
+.card{fill:var(--g-card,#ffffff);stroke:var(--g-card-edge,#dddcd3);stroke-width:1}
+.hd{fill:var(--g-line,#a3a69b)}
+.glyph{stroke:var(--g-glyph,#e2d6b0);stroke-width:2;stroke-linecap:round}
+.f-p{fill:var(--g-p,#d4694a)}.f-a{fill:var(--g-a,#34618f)}.f-m{fill:var(--g-m,#5a9466)}.f-d{fill:var(--g-d,#dba63a)}
+.f-p2{fill:var(--g-p2,#f8e3da)}.f-a2{fill:var(--g-a2,#e0e9f2)}.f-m2{fill:var(--g-m2,#e0ede1)}.f-d2{fill:var(--g-d2,#f7edcf)}
+.l-p{stroke:var(--g-p,#d4694a);fill:none}.l-a{stroke:var(--g-a,#34618f);fill:none}.l-m{stroke:var(--g-m,#5a9466);fill:none}.l-d{stroke:var(--g-d,#dba63a);fill:none}
+.warn{stroke:var(--g-warn,#c0503a);fill:none;stroke-width:1.6;stroke-dasharray:4 4;stroke-linecap:round}
+.warn-x{stroke:var(--g-warn,#c0503a);stroke-width:2.6;stroke-linecap:round}
+.warn-t{fill:var(--g-warn,#c0503a)}
+.tg{fill:var(--g-ink,#24271f)}
+</style>
+<defs><marker id="g0109-h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="hd" d="M1 1 L9 5 L1 9"/></marker></defs>
+<line class="ln" x1="0" y1="12" x2="18" y2="12"/>
+<text class="t s" x="26" y="16" text-anchor="start">설명용 흐름도 · 내용은 설명용 예시</text>
+<circle class="f-p" cx="36" cy="51" r="9"/>
+<path class="f-p" d="M20 78 Q20 63 36 63 Q52 63 52 78 Z"/>
+<text class="t b" x="36" y="100" text-anchor="middle">사용자</text>
+<rect class="f-a" x="146" y="40" width="100" height="44" rx="8"/>
+<text class="t b on" x="196.0" y="67.0" text-anchor="middle">앱</text>
+<rect class="f-m" x="316" y="40" width="100" height="44" rx="8"/>
+<text class="t b on" x="366.0" y="67.0" text-anchor="middle">모델</text>
+<rect class="f-d" x="452" y="36" width="98" height="52" rx="8"/>
+<text class="t b on-d" x="501.0" y="58.0" text-anchor="middle">도구</text>
+<text class="t s on-d" x="501.0" y="76.0" text-anchor="middle">검색·파일 읽기</text>
+<line class="l-p" x1="36" y1="110" x2="36" y2="590" style="stroke-width:2;opacity:.35"/>
+<line class="l-a" x1="196" y1="88" x2="196" y2="560" style="stroke-width:2;opacity:.35"/>
+<line class="l-m" x1="366" y1="88" x2="366" y2="560" style="stroke-width:2;opacity:.35"/>
+<line class="l-d" x1="506" y1="88" x2="506" y2="560" style="stroke-width:2;opacity:.35"/>
+<path class="f-d2" d="M84 160 H136 L150 174 V206 H84 Z"/><path class="f-d" d="M136 160 V174 H150 Z"/>
+<text class="t b" x="117" y="190" text-anchor="middle">Skill</text>
+<path class="ln" d="M42 140 L190 140" marker-end="url(#g0109-h)"/>
+<rect class="f-p2" x="86.1" y="116.0" width="59.8" height="22" rx="11.0"/>
+<text class="t xs tg" x="116.0" y="131" text-anchor="middle">① 요청</text>
+<path class="dl" d="M150 186 H 190"/>
+<path class="ln" d="M202 186 L360 186" marker-end="url(#g0109-h)"/>
+<rect class="f-a2" x="199.89999999999998" y="162.0" width="162.20000000000002" height="22" rx="11.0"/>
+<text class="t xs tg" x="281.0" y="177" text-anchor="middle">② 요청+Skill+도구 목록</text>
+<rect class="f-m" x="359" y="180" width="14" height="46" rx="4"/>
+<text class="t xs" x="380" y="207.0" text-anchor="start">실행 1</text>
+<path class="ln" d="M360 224 L202 224" marker-end="url(#g0109-h)"/>
+<rect class="f-m2" x="220.9" y="200.0" width="120.2" height="22" rx="11.0"/>
+<text class="t xs tg" x="281.0" y="215" text-anchor="middle">③ 문서 검색 요청</text>
+<path class="ln" d="M202 266 L500 266" marker-end="url(#g0109-h)"/>
+<rect class="f-a2" x="306.0" y="242.0" width="90.0" height="22" rx="11.0"/>
+<text class="t xs tg" x="351.0" y="257" text-anchor="middle">④ 검색 실행</text>
+<path class="ln" d="M500 302 L202 302" marker-end="url(#g0109-h)"/>
+<rect class="f-d" x="300.2" y="278.0" width="101.6" height="22" rx="11.0"/>
+<text class="t xs on-d" x="351.0" y="293" text-anchor="middle">찾은 파일 정보</text>
+<path class="ln" d="M202 338 L360 338" marker-end="url(#g0109-h)"/>
+<rect class="f-a2" x="230.2" y="314.0" width="101.6" height="22" rx="11.0"/>
+<text class="t xs tg" x="281.0" y="329" text-anchor="middle">파일 정보 추가</text>
+<rect class="f-m" x="359" y="332" width="14" height="46" rx="4"/>
+<text class="t xs" x="380" y="359.0" text-anchor="start">실행 2</text>
+<path class="ln" d="M360 376 L202 376" marker-end="url(#g0109-h)"/>
+<rect class="f-m2" x="220.9" y="352.0" width="120.2" height="22" rx="11.0"/>
+<text class="t xs tg" x="281.0" y="367" text-anchor="middle">⑤ 파일 읽기 요청</text>
+<path class="ln" d="M202 418 L500 418" marker-end="url(#g0109-h)"/>
+<rect class="f-a2" x="290.9" y="394.0" width="120.2" height="22" rx="11.0"/>
+<text class="t xs tg" x="351.0" y="409" text-anchor="middle">⑥ 파일 읽기 실행</text>
+<path class="ln" d="M500 454 L202 454" marker-end="url(#g0109-h)"/>
+<rect class="f-d" x="309.5" y="430.0" width="83.0" height="22" rx="11.0"/>
+<text class="t xs on-d" x="351.0" y="445" text-anchor="middle">안내문 글자</text>
+<path class="ln" d="M202 490 L360 490" marker-end="url(#g0109-h)"/>
+<rect class="f-a2" x="239.5" y="466.0" width="83.0" height="22" rx="11.0"/>
+<text class="t xs tg" x="281.0" y="481" text-anchor="middle">안내문 추가</text>
+<rect class="f-m" x="359" y="484" width="14" height="46" rx="4"/>
+<text class="t xs" x="380" y="511.0" text-anchor="start">실행 3</text>
+<path class="ln" d="M360 528 L202 528" marker-end="url(#g0109-h)"/>
+<rect class="f-m2" x="236.0" y="504.0" width="90.0" height="22" rx="11.0"/>
+<text class="t xs tg" x="281.0" y="519" text-anchor="middle">⑦ 최종 정리</text>
+<path class="ln" d="M190 566 L42 566" marker-end="url(#g0109-h)"/>
+<rect class="f-a2" x="86.1" y="542.0" width="59.8" height="22" rx="11.0"/>
+<text class="t xs tg" x="116.0" y="557" text-anchor="middle">⑧ 표시</text>
+<rect class="card" x="0" y="592" width="330" height="92" rx="10"/>
+<text class="t b" x="14" y="614" text-anchor="start">교육 A 신청 정리</text>
+<text class="t xs tg" x="14" y="636" text-anchor="start">교육일 10월 8일 · 신청 마감: 일반 10월 5일까지</text>
+<text class="t xs tg" x="14" y="652" text-anchor="start">주의: 10월 7일 마감은 지정 대상자에게만</text>
+<text class="t xs tg" x="14" y="668" text-anchor="start">확인 필요: 신청 방법과 제출 서류</text>
+<rect class="f-d" x="356" y="600" width="14" height="14" rx="3"/>
+<text class="t xs" x="376" y="612" text-anchor="start">도구가 실제로 가져온 정보</text>
+<rect class="f-m2" x="356" y="624" width="14" height="14" rx="3"/>
+<text class="t xs" x="376" y="636" text-anchor="start">모델이 만든 출력</text>
+<rect class="f-a2" x="356" y="648" width="14" height="14" rx="3"/>
+<text class="t xs" x="376" y="660" text-anchor="start">앱이 보내는 입력</text>
+<text class="t s" x="0" y="708" text-anchor="start">모델은 세 번, 도구는 두 번 실행됩니다. 모든 정보는 앱을 거칩니다.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkYzJkNDY1MC01MTI5LTRkMmEtOTRkYy00MjMyM2U1OTFhYmQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEGf93rOeacoKyRpM9wTHe4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3OTRiOTllYi0wYWI3LTRiNmMtYjRjNS03MWQ5ZGRlZDI5NGFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo1xkkGSBCgDCh18wu7IFG5AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHWUMO3OY1/hcjV006udV7frhP/mL/HhxASEB2JrMrhekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaE3B35XxeFq0WXnQjXm6BAkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIENNngZmQgcqJoRX6FFVw7ykVAujN5x50rqrntIyVXFbZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR+ZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmRjMmQ0NjUwLTUxMjktNGQyYS05NGRjLTQyMzIzZTU5MWFiZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVhY2QxNWFkLTA3NGItNGQzMi1hOGRjLTMyNThhMWQ5MGJkMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAdZQw7c5jX+FyNXTTq51Xt+uE/+Yv8eHEBIQHYmsyuF6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggQ1l0PZ878v3MAlGsyvgzG7UKPYIcDv26/7kBBDP1iICiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLO7JsM8VLK5TDEYVemvWN93Yr8PkCtItuXClObm+6MZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQA+geVo+bay8Z+ETcdU1LaDFgb4x9pbLD8mTQw5q4ZGVgxI1ELxjH2c08+JU5m5Zp+WjgDdS77Or/zOCR6iRsQs=</c2pa:manifest></metadata></svg>

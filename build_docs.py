@@ -26,6 +26,10 @@ def convert_figure(block):
                 # 페이지에 넣을 때는 그림에 필요 없는 메타데이터 블록을 뺀다(파일 자체는 그대로 둔다)
                 svg = re.sub(r'<metadata>.*?</metadata>', '', svg, flags=re.S)
                 svg = re.sub(r'\s+xmlns:c2pa="[^"]*"', '', svg)
+                # 그림 안의 <style>은 페이지 전체에 적용되므로, 규칙마다 앞에 .fig-svg를 붙여 그림 안으로 한정한다
+                svg = re.sub(r'<style>(.*?)</style>', lambda m: '<style>' + re.sub(
+                    r'([^{}]+)\{', lambda r: ','.join('.fig-svg ' + x.strip() for x in r.group(1).split(',')) + '{',
+                    m.group(1)) + '</style>', svg, flags=re.S)
                 out.append('<div class="fig-svg">' + ' '.join(svg.split('\n')) + '</div>')
             else:
                 out.append(im if not alt else im.replace('![]', f'![{alt.group(1).strip()}]', 1))
